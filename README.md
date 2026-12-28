@@ -2,25 +2,21 @@
 
 # Welcome to My GitHub Profile!
 
-Hi there! I'm Samson Ugochukwu Egbuchulam, also known as hashtagsam on GitHub. I am a solutions architect, and a DevOps specialist. Machine learning is also an area in which I am very passionate and have dobtained an MSc. in Data Science. I work with teams in developing modern applications and deploying them to the cloud.
+Hi there! I'm Samson Ugochukwu Egbuchulam, also known as hashtagsam on GitHub. DevOps / Platform Engineer based in the UK, focused on secure, automated and cost-aware cloud platforms.
+I build infrastructure the way I'd want to inherit it: as code, tested, policy-checked, and documented.
 
-## About Me
+## Toolbox
 
-- **Hard Skills**: 
-  - Python
-  - Bash Scripting,
-  - Jenkins
-  - Ansible
-  - Terraform
-  - Kubernetes
-  - Helm
-  - Docker
-  - AWS Cloud
-  - GCP
-  - Terraform, etc
+**Cloud:** AWS · Google Cloud
+**IaC & config:** Terraform · Helm
+**Containers:** Docker · Kubernetes · Karpenter · Kyverno
+**CI/CD & GitOps:** GitHub Actions (OIDC) · Argo CD
+**Security:** Sigstore / Cosign · Trivy · Semgrep · Checkov · OPA / conftest · gitleaks
+**Observability:** Prometheus · Grafana · OpenCost
+
     
-- 🌱 **Currently Learning**: 
-  - Postman, DevSecOps, RedHat, OpenShift,
+## 🌱 **Currently Learning**: 
+  - DevSecOps, OpenShift, CKA
   - I'm constantly expanding my knowledge in cloud technologies and machine learning frameworks.
 - 👯 **Collaboration Interests**: 
   - Currently collaborating (freelance) on an ML project to deploy a machine-learning model for image segmentation.
@@ -35,6 +31,13 @@ Hi there! I'm Samson Ugochukwu Egbuchulam, also known as hashtagsam on GitHub. I
 - ⚡ **Fun Fact**: 
   - I am a recording gospel artist.
 
+## What I care about
+
+- **Secure by default:** no long-lived credentials, least privilege, guardrails as code
+- **Proving controls work:** every guardrail tested by trying to break it
+- **Cost awareness:** measuring what infrastructure really costs, and reducing it
+- **Clear documentation:** READMEs and write-ups that explain the *why*, not just the *how*
+
 ## Sample Projects
 ### Project 1: Cost Optimization using Karpenter
 - **Description**: Built a Spot-first, auto-scaling AWS EKS cluster that cut compute cost by 50–75% compared with a static node group, using Terraform, approval-gated keyless CI/CD and policy guardrails.
@@ -42,25 +45,21 @@ Hi there! I'm Samson Ugochukwu Egbuchulam, also known as hashtagsam on GitHub. I
 - **Repository**: [cost-opt-karpenter](https://github.com/hashtagsam/cost-optimization-with-karpenter)
 - **Project writeup**: [Full Project Description](https://github.com/hashtagsam/cost-optimization-with-karpenter/blob/8d77f18e4796adce0bfa3073d1b0042533aecfcc/docs/PROJECT-WRITEUP%20(1).md)
 
-### Project 2: Wildrydes
-- **Description**: An Uber-like app that allows riders to request unicorns instead of regular taxis.
-- **Technologies**: AWS Amplify, Cognito, API Gateway, Lambda, DynamoDB, CodeCommit, IAM
-- **Repository**: [cloud-project-2](https://github.com/hashtagsam/cloud-project-2)
-
-### Project 3: Deploying a Web Application Using AWS SaaS and PaaS Services
-- **Description**: Deploying a Java application to the cloud using various AWS services.
-- **Technologies**: AWS Elastic Beanstalk, CloudFront, IAM, Amazon Certificate Manager (ACM), Amazon MQ, Amazon RDS, S3, Route 53, ElastiCache, and third-party service GoDaddy for domain name creation.
-- **Repository**: [cloud-project-3](https://github.com/hashtagsam/cloud-project-3).
+### Project 2: Secure Supply Chain
+- **Description**: Built a hardened CI/CD pipeline that tests, scans, signs and attests container images (SBOM and SLSA provenance) using keyless Sigstore signing, and a Kubernetes admission policy that only runs images signed by that pipeline on main.
+- **Technologies**: GitHub Actions (OIDC, artifact attestations, rulesets, Dependabot), Docker, Python, Semgrep, Trivy, Syft (CycloneDX SBOM), Sigstore (Cosign, Fulcio, Rekor), SLSA, Amazon ECR, AWS IAM, Terraform, Kubernetes (kind), Kyverno, Helm, gitleaks
+- **Repository**: [secure-supply-chain](https://github.com/hashtagsam/secure-supply-chain)
+  
+### Project 3: Deploying AWS Landing Zone using Terraform
+- **Description**: Built a governed multi-account AWS foundation in Terraform, with OUs and service control policy guardrails, centralised tamper-resistant logging, organisation-wide threat detection and compliance from a delegated security account, SSO with short-lived access, and an OIDC-based CI/CD pipeline with policy-as-code checks and drift detection.
+- **Technologies**:AWS Organizations, Service Control Policies, IAM Identity Center, CloudTrail, S3, KMS, GuardDuty, Security Hub, AWS Config, AWS Budgets, Cost Anomaly Detection, Terraform, GitHub Actions (OIDC), OPA/conftest (Rego), Checkov, TFLint
+- **Repository**: [aws-landing-zone](https://github.com/hashtagsam/aws-landing-zone).
 
 ### Project 4: Containerizing an Application Using Docker and Vagrant VMs
 - **Description**: Containerizing a Java application using Docker Compose.
 - **Technologies**: Docker, Vagrant, MySQL, RabbitMQ, Memcached, Nginx.
 - **Repository**: [vprofile-project](https://github.com/hashtagsam/vprofile-project/tree/containers).
   
-### Project 1: Web App Deployment Using PaaS
-- **Description**: A simple web application using API to integrate Lambda with DynamoDB.
-- **Technologies**: AWS Amplify, DynamoDB, Lambda, IAM, API Gateway
-- **Repository**: [cloud-project-1](https://github.com/hashtagsam/cloud-project-1)
 
 ## Education
 **Formal:**
