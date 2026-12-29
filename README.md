@@ -7,12 +7,12 @@ I build infrastructure the way I'd want to inherit it: as code, tested, policy-c
 
 ## Toolbox
 
-**Cloud:** AWS · Google Cloud
-**IaC & config:** Terraform · Helm
-**Containers:** Docker · Kubernetes · Karpenter · Kyverno
-**CI/CD & GitOps:** GitHub Actions (OIDC) · Argo CD
-**Security:** Sigstore / Cosign · Trivy · Semgrep · Checkov · OPA / conftest · gitleaks
-**Observability:** Prometheus · Grafana · OpenCost
+- **Cloud:** AWS · Google Cloud
+- **IaC & config:** Terraform · Helm
+- **Containers:** Docker · Kubernetes · Karpenter · Kyverno
+- **CI/CD & GitOps:** GitHub Actions (OIDC) · Argo CD
+- **Security:** Sigstore / Cosign · Trivy · Semgrep · Checkov · OPA / conftest · gitleaks
+- **Observability:** Prometheus · Grafana · OpenCost
 
     
 ## 🌱 **Currently Learning**: 
